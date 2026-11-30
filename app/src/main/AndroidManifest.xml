@@ -1,6 +1,4 @@
-<manifest xmlns:android="http://android.com"
-    package="com.example.pocoedgelight">
-
+<manifest xmlns:android="http://android.com">
     <!-- Required to draw over the lock screen and other apps -->
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
     <!-- Required to wake the screen when a notification arrives -->
